@@ -22,19 +22,25 @@ function App() {
         <Header />
         <div>
           <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/Home" element={<Home />} />
-            <Route path="/PBB1" element={<PBB1 />} />
-            <Route path="/PBB2" element={<PBB2 />} />
-            <Route path="/PBB3" element={<PBB3 />} />
-            <Route path="/PBB4" element={<PBB4 />} />
-            <Route path="/PBB5" element={<PBB5 />} />
-            <Route path="/PBB6" element={<PBB6 />} />
-            <Route path="/PBB7" element={<PBB7 />} />
-            <Route path="/PBB8" element={<PBB8 />} />
-            <Route path="/PBB9" element={<PBB9 />} />
-            <Route path="/Citations" element={<Citations />} />
-            <Route path="/Synthesis" element={<Synthesis />} />
+            <Route path="/engr-330-final-site" element={<Home />} />
+            <Route path="/engr-330-final-site/Home" element={<Home />} />
+            <Route path="/engr-330-final-site/PBB1" element={<PBB1 />} />
+            <Route path="/engr-330-final-site/PBB2" element={<PBB2 />} />
+            <Route path="/engr-330-final-site/PBB3" element={<PBB3 />} />
+            <Route path="/engr-330-final-site/PBB4" element={<PBB4 />} />
+            <Route path="/engr-330-final-site/PBB5" element={<PBB5 />} />
+            <Route path="/engr-330-final-site/PBB6" element={<PBB6 />} />
+            <Route path="/engr-330-final-site/PBB7" element={<PBB7 />} />
+            <Route path="/engr-330-final-site/PBB8" element={<PBB8 />} />
+            <Route path="/engr-330-final-site/PBB9" element={<PBB9 />} />
+            <Route
+              path="/engr-330-final-site/Citations"
+              element={<Citations />}
+            />
+            <Route
+              path="/engr-330-final-site/Synthesis"
+              element={<Synthesis />}
+            />
           </Routes>
         </div>
         <Footer />

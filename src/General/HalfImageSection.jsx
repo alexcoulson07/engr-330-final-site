@@ -1,5 +1,8 @@
 import PageSection from "./PageSection";
 
+const PUBLIC_ASSET_BASE =
+  "https://raw.githubusercontent.com/alexcoulson07/engr-330-final-site/main/public";
+
 export default function HalfImageSection({
   className,
   title,
@@ -19,7 +22,11 @@ export default function HalfImageSection({
         className={`relative min-w-0 ${imageRight ? "order-2" : "order-1"}`}
       >
         <img
-          src={image}
+          src={
+            image
+              ? `${PUBLIC_ASSET_BASE}/${image.replace(/^\/+/, "")}`
+              : undefined
+          }
           alt={altText}
           className="absolute inset-0 h-full w-full object-cover object-center"
         />

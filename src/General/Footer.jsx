@@ -1,14 +1,17 @@
 import { Link } from "react-router-dom";
 
+const PUBLIC_ICON_BASE =
+  "https://raw.githubusercontent.com/alexcoulson07/engr-330-final-site/main/public/Icons";
+
 export default function Footer() {
   return (
     <footer className="bg-footer min-h-75 flex-1 bg-slate-400 text-black text-md px-10 py-5">
       <div className="flex justify-end">
         <div className="grid gap-10 grid-cols-4 grid-rows-3 text-left grid-flow-col">
-          <Link to={"/Home"}>
+          <Link to={"/engr-330-final-site/Home"}>
             <div className="flex">
               <img
-                src={"/Icons/HOME24.svg"}
+                src={`${PUBLIC_ICON_BASE}/HOME24.svg`}
                 width={24}
                 height={24}
                 className="ml-5 mr-2"
@@ -16,10 +19,10 @@ export default function Footer() {
               <p>Home</p>
             </div>
           </Link>
-          <Link to={"/PBB1"}>
+          <Link to={"/engr-330-final-site/PBB1"}>
             <div className="flex">
               <img
-                src={"/Icons/WALK24.svg"}
+                src={`${PUBLIC_ICON_BASE}/WALK24.svg`}
                 width={24}
                 height={24}
                 className="ml-5 mr-2"
@@ -27,10 +30,10 @@ export default function Footer() {
               <p>PBB1</p>
             </div>
           </Link>
-          <Link to={"/PBB2"}>
+          <Link to={"/engr-330-final-site/PBB2"}>
             <div className="flex">
               <img
-                src={"/Icons/CUBE24.svg"}
+                src={`${PUBLIC_ICON_BASE}/CUBE24.svg`}
                 width={24}
                 height={24}
                 className="ml-5 mr-2"
@@ -38,10 +41,10 @@ export default function Footer() {
               <p>PBB2</p>
             </div>
           </Link>
-          <Link to={"/PBB3"}>
+          <Link to={"/engr-330-final-site/PBB3"}>
             <div className="flex">
               <img
-                src={"/Icons/HISTORY24.svg"}
+                src={`${PUBLIC_ICON_BASE}/HISTORY24.svg`}
                 width={24}
                 height={24}
                 className="ml-5 mr-2"
@@ -49,10 +52,10 @@ export default function Footer() {
               <p>PBB3</p>
             </div>
           </Link>
-          <Link to={"/PBB4"}>
+          <Link to={"/engr-330-final-site/PBB4"}>
             <div className="flex">
               <img
-                src={"/Icons/INTERSECTION24.svg"}
+                src={`${PUBLIC_ICON_BASE}/INTERSECTION24.svg`}
                 width={24}
                 height={24}
                 className="ml-5 mr-2"
@@ -60,10 +63,10 @@ export default function Footer() {
               <p>PBB4</p>
             </div>
           </Link>
-          <Link to={"/PBB5"}>
+          <Link to={"/engr-330-final-site/PBB5"}>
             <div className="flex">
               <img
-                src={"/Icons/GAVEL24.svg"}
+                src={`${PUBLIC_ICON_BASE}/GAVEL24.svg`}
                 width={24}
                 height={24}
                 className="ml-5 mr-2"
@@ -71,10 +74,10 @@ export default function Footer() {
               <p>PBB5</p>
             </div>
           </Link>
-          <Link to={"/PBB6"}>
+          <Link to={"/engr-330-final-site/PBB6"}>
             <div className="flex">
               <img
-                src={"/Icons/WORK24.svg"}
+                src={`${PUBLIC_ICON_BASE}/WORK24.svg`}
                 width={24}
                 height={24}
                 className="ml-5 mr-2"
@@ -82,10 +85,10 @@ export default function Footer() {
               <p>PBB6</p>
             </div>
           </Link>
-          <Link to={"/PBB7"}>
+          <Link to={"/engr-330-final-site/PBB7"}>
             <div className="flex">
               <img
-                src={"/Icons/TOOL24.svg"}
+                src={`${PUBLIC_ICON_BASE}/TOOL24.svg`}
                 width={24}
                 height={24}
                 className="ml-5 mr-2"
@@ -93,10 +96,10 @@ export default function Footer() {
               <p>PBB7</p>
             </div>
           </Link>
-          <Link to={"/PBB8"}>
+          <Link to={"/engr-330-final-site/PBB8"}>
             <div className="flex">
               <img
-                src={"/Icons/COMMUNITY24.svg"}
+                src={`${PUBLIC_ICON_BASE}/COMMUNITY24.svg`}
                 width={24}
                 height={24}
                 className="ml-5 mr-2"
@@ -104,10 +107,10 @@ export default function Footer() {
               <p>PBB8</p>
             </div>
           </Link>
-          <Link to={"/PBB9"}>
+          <Link to={"/engr-330-final-site/PBB9"}>
             <div className="flex">
               <img
-                src={"/Icons/GROUP24.svg"}
+                src={`${PUBLIC_ICON_BASE}/GROUP24.svg`}
                 width={24}
                 height={24}
                 className="ml-5 mr-2"
@@ -115,10 +118,10 @@ export default function Footer() {
               <p>PBB9</p>
             </div>
           </Link>
-          <Link to={"/Synthesis"}>
+          <Link to={"/engr-330-final-site/Synthesis"}>
             <div className="flex">
               <img
-                src={"/Icons/GLOBE24.svg"}
+                src={`${PUBLIC_ICON_BASE}/GLOBE24.svg`}
                 width={24}
                 height={24}
                 className="ml-5 mr-2"
@@ -126,10 +129,10 @@ export default function Footer() {
               <p>Synthesis</p>
             </div>
           </Link>
-          <Link to={"/Citations"}>
+          <Link to={"/engr-330-final-site/Citations"}>
             <div className="flex">
               <img
-                src={"/Icons/QOUTE24.svg"}
+                src={`${PUBLIC_ICON_BASE}/QOUTE24.svg`}
                 width={24}
                 height={24}
                 className="ml-5 mr-2"
