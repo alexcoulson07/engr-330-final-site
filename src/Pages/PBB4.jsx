@@ -7,7 +7,7 @@ export default function PBB4() {
     <PageSkeleton>
       <PageHeader
         title="Intersectional Analysis"
-        subtitle="AI systems have been incarcerated in many aspects of society. However, they have clear performance issues when it comes to race and gender, and especially their intersection.
+        subtitle="AI systems have been incorporating in many aspects of society. However, they have clear performance issues when it comes to race and gender, and especially their intersection.
 "
         className="text-black bg-taupe-200"
       />
